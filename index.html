@@ -1,0 +1,70 @@
+<!--Project work traccia 3.7 Michele Cazzolo Matricola N.0312200191-->
+<!DOCTYPE html>
+<!--Il tag <html> è il contenitore di tutto il file che indica al browser che il contenuto all'interno è un documento HTML, L'attributo lang serve a specificare la lingua in cui viene visualizzata la pagine web-->
+<html lang="it">
+<!--All'interno del tag <head> possiamo trovare informazioni cruciali per corretta visualizzazione della pagina web, come ad esempio la definizione del set di caratteri UTF-8,
+il viewport responsivo per adattare il contenuto della pagina a schermi di diverse dimensioni, il titolo della pagina, il collegamente con il file CSS per attribuire correttamente lo stile ai vari elementi
+e l'icona della pagina-->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downloads</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./file/icona.ico">
+</head>
+<!--All'interno del body troviamo invece il contenuto principale della pagina che andremo a vedere nel dettaglio-->
+<body>
+
+    <!--All'interno dell'header troviamo gli elementi introduttivi del sito che compongono la barra di navigazione tra cui un heading tag che descrive il contenuto della pagina e una 
+    unordered list con all'interno i link utili all'utente cliccabili, l'attributo target="_blank" serve ad aprire i link in una nuova pagina per una questione di comodità d'uso-->
+    <header>
+        <h1 class="titolo_nav_bar">Report di Sostenibilità Giovanni Rana</h1>
+        <nav>
+            <ul class="navbar_links">
+                <li><a href="https://www.giovannirana.it/" target="_blank">Sito Originale</a></li>
+                <li><a href="https://www.unipegaso.it/lauree-triennali/informatica-per-le-aziende-digitali" target="_blank">Università</a></li>
+                <li><a href="mailto:michelecazzolo01@gmail.com">Contattami</a></li>     
+            </ul>
+        </nav>
+    </header>
+
+    <!--Dentro il tag main troviamo gli elementi principali della pagina, in questo caso tre sezioni di testo con informazioni riguardanti il caso studio del project work e 
+    due bottoni per il download dei report di sostenibilità-->
+
+    <main>
+
+        <!--Ho scelto di suddividere i paragrafi di testo in tre div distinti per visualizzarli separatamente sulla pagina web. Inoltre, ho assegnato a ciascun div una classe unica, 
+        così da poter modificare lo stile di un singolo paragrafo in futuro senza influire sugli altri.-->
+        <div class="slide1">
+            <h1 class="titolo1">L'Impegno per la Sostenibilità di Giovanni Rana</h1>
+            <p class="paragrafo1">Nei Rapporti di Sostenibilità del gruppo Giovanni Rana vengono evidenziati l'impegno dell'azienda a integrare pratiche etiche e sostenibili nel proprio operato e la cura alla qualità dei propri prodotti. Fin dalla fondazione nel 1962, l'azienda ha basato la propria crescita su valori fondamentali quali l'etica e la sostenibilità. L'iniziativa "Nutriamo il nostro futuro" rappresenta l'approccio proattivo dell'azienda nel contribuire al benessere collettivo delle comunità e alla tutela dell'ambiente.</p>
+        </div>
+
+        <div class="slide2">
+            <h1 class="titolo2">Innovazione Sostenibile</h1>
+            <p class="paragrafo2">L'azienda vede l'innovazione come un elemento chiave per garantire la sostenibilità a lungo termine. Grazie a questo modo di pensare, è riuscita a migliorare la qualità dei prodotti e a tagliare sui consumi energetici. In più, punta a intrecciare la competitività economica con un'innovazione che rispetti l'ambiente, in modo da ridurre i rischi e scovare nuove occasioni di crescita in un mercato che cambia di continuo.</p>
+        </div>
+
+        <div class="slide3">
+            <h1 class="titolo3">Responsabilità Sociale d'Impresa</h1>
+            <p class="paragrafo3">Il gruppo Giovanni Rana è attivamente impegnato nel contesto sociale, ritenendo che l'attività d'impresa comporti una responsabilità verso la società. L'azienda mira a promuovere un ambiente di lavoro sicuro e inclusivo, dove la diversità sia vista come una risorsa. Questa filosofia guida l'azienda nel contribuire al miglioramento della qualità della vita e al benessere collettivo.</p>
+        </div>
+
+        <!--All'interno di questo div ho inserito i due bottoni per il download dei report di sostenibilità disponibili al momento della realizzazione del project work.
+        Entrambi i bottoni si trovano all'interno di un anchor tag che punta alla posizione dei report così da permetterne il download-->
+        <div class="buttons">
+        
+            <a href="./file/sost2022.pdf" download="Report di sostenibilità 2022"><button class="button1">Report 2022</button></a>
+        
+            <a href="./file/sost2023.pdf" download="Report di sostenibilità 2023"><button class="button2">Report 2023</button></a>
+        
+        </div>
+    </main>
+
+    <!--Infine ho inserito un footer contenente un paragrafo con informazioni riguardanti il project work-->
+    <footer>
+        <p>Traccia Project Work 3.7, A.A. 2024/2025 Michele Cazzolo</p>
+    </footer>
+    
+</body>
+</html>

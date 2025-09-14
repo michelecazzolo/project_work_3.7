@@ -1,0 +1,149 @@
+/*il selettore "*" serve ad applicare delle regole di stile universali.*/
+* {
+    /*il modello "border-box" fa si che padding e bordi sono inclusi nella larghezza e altezza degli elementi. 
+    Questo rende più prevedibile il dimensionamento degli elementi rispetto al modello predefinito "content-box"*/
+    box-sizing: border-box;
+    /*Impostare margini e padding di tutti gli elementi HTML a 0 serve ad eliminare tutte le differenze predefinite tra browser e garantisce un controllo totale sullo stile.*/
+    margin: 0;
+    padding: 0;
+}
+
+/*Queste proprietà attribuite al body del sito servono ad impostare lo sfondo del sito*/
+body {
+    background-image: url(./file/sfondo.jpg); /*imposta come sfondo del sito*/
+    background-attachment: fixed; /*Fa si che lo sfondo rimanga fermo durante lo scorrimento*/
+    background-size: cover; /*Serve a far ricoprire all'immagine l'intero body mantenendo le proporzioni*/
+    backdrop-filter: blur(8 px); /*Crea un leggero effetto sfocatura allo sfondo*/
+}
+
+/*Il punto prima del nome della classe serve a selezionarla e modificare le proprietà di stile di quella singola classe*/
+.titolo_nav_bar {
+    font-family: Arial, Helvetica, sans-serif; /*cambia il font del testo e imposta dei fallback in caso il primo font non sia disponibile*/
+    color: #f4d58d; /*cambia il colore del testo al valore esadecimale selezionato*/   
+}
+
+/*Grazie all'uso della virgola è possibile selezionare più elementi per modificarne lo stile evitando ripetizioni*/
+li, a{
+    font-family: Arial, Helvetica, sans-serif; /*cambia il font del testo e imposta dei fallback in caso il primo font non sia disponibile*/
+    font-size: 22px; /*Modifica la grandezza del testo al valore di pixel selezionato*/
+    font-weight: 500; /*Modifica lo spessore del testo, più alto è il valore attribuito e più il testo sarà spesso*/
+    color: #f4d58d; /*cambia il colore del testo al valore esadecimale selezionato*/
+    text-decoration: none; /*rimuove la sottolineatura predefinita degli anchor tags*/
+    display: inline-block; /*Fa sì che gli elementi <li> e <a> si comportino come blocchi in linea, permettendo di applicare padding e altre proprietà di layout*/
+    padding: 0px 20px; /*Aggiunge 20px di padding orizzontale per spaziare gli elementi in linea*/
+    transition: all 0.5s ease; /*applica una transizione fluida utile agli effetti "hover"*/
+}
+
+/*questi stili vengono applicati agli anchor tag quando ci si passa il cursore sopra*/
+a:hover{
+    color: white; /*cambia il colore del testo in bianco quando si passa il cursore sopra*/
+    zoom: 1.1; /*ingrandisce leggermente l'elemento quando si passa il cursore sopra*/
+}
+
+header {
+    display: flex;/*Imposta il layout dell'header come flexbox*/
+    background-color: #8d0801; /*cambia il colore dello sfondo in rosso scuro*/
+    justify-content: space-between; /*Distribuisce gli elementi figli agli estremi dell'header*/
+    align-items: center; /*all'inea verticalmente gli elementi al centro*/
+    padding: 20px 5%; /*aggiunge 20px di padding verticale e 5% orizzontale*/
+}
+
+.navbar_links {
+    list-style: none; /*rimuove lo sile predefinito dalle liste*/
+}
+
+
+.slide1, .slide2, .slide3 {
+    margin: 5% 10% 0 10%; /*aggiunge un margine del 5% in alto e 10% a sinistra e destra*/
+    font-family: Arial, Helvetica, sans-serif; /*cambia il font del testo e imposta dei fallback in caso il primo font non sia disponibile*/
+    color: #001427; /*imposta il colore del testo in blu scuro*/
+    padding: 50px; /*aggiunge 50px di padding interno su tutti i lati*/
+    background-color: #f4d58db4; /*Sfondo giallo chiaro semitrasparente*/
+    border: #001427 2px solid; /*imposta un bordo solido blu scuro con uno spessore di 2px*/
+    border-radius: 25px; /*arrotonda i bordi di 25px*/
+    backdrop-filter: blur(10px); /*applica un effetto sfocatura allo sfondo che in combinazione all'opacità ridotta crea un effetto vetro*/
+}
+
+.titolo1, .titolo2, .titolo3 {
+    margin-bottom: 30px; /*imposta un margine inferiore di 30px tra titolo del paragrafo e testo*/
+}
+
+.paragrafo1, .paragrafo2, .paragrafo3{
+    font-size: 25px; /*imposta la grandezza del font dei paragrafi a 25px*/
+}
+
+.buttons {
+    padding: 5% 0 5% 0; /*imposta un padding superiore e inferiore del 5%*/
+    display: flex; /*usa flexbox per il layout*/
+    justify-content: space-evenly; /*distribuisce uniformemente i pulsanti sull'asse orizzontale*/
+    align-items: center; /*allinea i pulsanti al centro verticalmente*/
+}
+
+.button1, .button2{
+    height: 120px; /*imposta un'altezza fissa di 120px*/
+    width: 320px; /*imposta una larghezza fissa di 320px*/
+    color: #f4d58d; /*imposta il colore del testo in giallo chiaro*/
+    border-radius: 60px; /*smussa i bordi dei pulsanti per dare un effetto pillola*/
+    border: 2px solid #8d0801; /*imposta un bordo solido largo 2px di color rosso scuro*/
+    font-size: 20px; /*imposta la grandezza del font a 20px*/
+    font-weight: 500; /*Modifica lo spessore del testo, più alto è il valore attribuito e più il testo sarà spesso*/
+    text-decoration: none; /*rimuove la formattazione predefinita degli anchor tag*/
+    background-color: #5f97809d; /*imposta lo sfondo dei pulsanti di un colore verde acqua semitrasparante*/
+    cursor: pointer; /*cambia il cursore in un puntatore per indicare che è cliccabile*/
+    transition: all 0.5s ease; /*applica una transizione fluida utile agli effetti "hover"*/
+    backdrop-filter: blur(10px); /*applica un effetto sfocatura allo sfondo che in combinazione all'opacità ridotta crea un effetto vetro*/
+}
+
+.button1:hover, .button2:hover {
+    color: white; /*cambia il colore del testo in bianco quando ci si passa sopra con il cursore*/
+    background-color: #65c29be8; /*cambia il colore dello sfondo in azzurro chiaro quando si passa il cursore sopra*/
+    border-radius: 40px; /*cambia la smussatura dei bordi a 40px quando ci si passa sopra con il cursore*/
+    zoom:1.1; /*ingrandisce leggermente la dimensione dei pulsanti quando si passa il cursore sopra*/
+}
+
+.button1:active, .button2:active {
+    box-shadow: darkred 2px 2px 0 0; /*aggiunge un'ombra rossa scura quando il pulsante è cliccato*/
+    transform: translate(2px, 2px); /*sposta il pulsante di 2px verso destra e in basso, simulando un effetto di pressione*/
+}
+
+footer {
+    text-align: center; /*allinea il testo al centro*/
+    font-size: 25px; /*imposta la grandezza del testo a 25px*/
+    width: 100%; /*permette all'elemento di occupare la gradezza orizzontale disponibile dello schermo*/
+    bottom: 0; /*posiziona il footer  in basso*/
+    position: fixed; /*fissa il footer in fondo alla finestra, indipendentemente dallo scorrimento*/
+    color: #8d0801; /*imposta il colore del testo in rosso scuro*/
+    background-color: #f4d58d; /*imposta il colore dello sfondo del footer in giallo chiaro*/
+    font-family: Arial, Helvetica, sans-serif; /*cambia il font del testo e imposta dei fallback in caso il primo font non sia disponibile*/
+}
+
+
+/*le regole di stile all'interno della media query si applicano solo a schermi piccole di dimensioni (massime di 600px di lunghezza in questo caso) per permettere una maggiore
+fruibilità sui dispositivi mobili*/
+@media only screen and (max-width: 600px) {
+
+    a:hover{
+    color: white; /*cambia il colore del testo in bianco quando si passa il cursore sopra*/
+    zoom: 0; /*fa si che sui dispositivi mobili la dimensione dei link nel header non cambi per evitare ridimensionamenti non voluti della navbar*/
+    }
+
+
+    .buttons {
+        display: flex; /*usa flexbox per il layout*/
+        flex-direction: column; /*usa flexboux per il layout*/
+        align-items: center; /*allinea i pulsanti al centro verticalmente*/
+        gap: 100px; /*aggiunge 100px di spazio tra i pulsanti*/
+        padding: 100px; /*aggiunge 100px di padding per distanziare meglio i pulsanti*/
+    }
+
+    .slide1, .slide2, .slide3  {
+        text-align: center; /*allinea il testo al centro*/
+        margin-left: 10%; /*aggiunge margini del 10% a sinistra*/
+        margin-right: 10%; /*aggiunge margini del 10% a destra*/
+    }
+
+    footer {
+        font-size: 22px; /*imposta la grandezza del testo del footer a 22px*/
+    }
+
+}
